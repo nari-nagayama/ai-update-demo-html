@@ -1,0 +1,10 @@
+# 公開しないファイル（.gitignore と同じ書き方）
+.git
+.gitignore
+.assetsignore
+.env
+.env.*
+.DS_Store
+README.md
+AGENTS.md
+wrangler.jsonc
